@@ -1,0 +1,185 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+  padding: 8rem 5rem 5rem;
+  position: relative;
+  overflow: hidden;
+  flex-wrap: wrap;
+}
+
+/* Orbs */
+.hero__orb {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.hero__orb--1 {
+  width: 520px; height: 520px;
+  background: radial-gradient(circle, #9B5CF622 0%, transparent 70%);
+  top: 5%; left: 0%;
+}
+.hero__orb--2 {
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, #6EE7F722 0%, transparent 70%);
+  bottom: 5%; right: 5%;
+}
+.hero__orb--3 {
+  width: 250px; height: 250px;
+  background: radial-gradient(circle, #f093fb11 0%, transparent 70%);
+  top: 40%; left: 40%;
+}
+
+/* Content */
+.hero__content { flex: 1 1 400px; max-width: 580px; z-index: 1; }
+
+.hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #9B5CF611;
+  border: 1px solid #9B5CF633;
+  border-radius: 99px;
+  padding: 0.35rem 1rem;
+  margin-bottom: 1.8rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #9B5CF6;
+  font-weight: 700;
+}
+.hero__badge-dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: #4ade80;
+  animation: pulse 2s ease infinite;
+}
+
+.hero__name {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  font-weight: 900;
+  line-height: 1.0;
+  letter-spacing: -0.03em;
+  margin-bottom: 1rem;
+  color: #f0f0ff;
+}
+
+.hero__subtitle {
+  font-size: clamp(1rem, 2vw, 1.3rem);
+  color: #888;
+  margin-bottom: 0.6rem;
+  font-weight: 300;
+  min-height: 2em;
+}
+.typewriter { color: #9B5CF6; font-weight: 600; }
+.typewriter__cursor {
+  display: inline-block;
+  width: 2px; height: 1.1em;
+  background: #9B5CF6;
+  margin-left: 3px;
+  vertical-align: middle;
+  animation: blink 0.8s step-end infinite;
+}
+
+.hero__desc {
+  max-width: 480px;
+  margin: 1.2rem 0 2.5rem;
+  color: #666;
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
+
+.hero__btns { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2rem; }
+.hero__btn  { padding: 0.85rem 2rem; font-size: 0.9rem; }
+
+.hero__social {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+.hero__social-link {
+  color: #888;
+  font-size: 0.8rem;
+  border: 1px solid #222;
+  border-radius: 99px;
+  padding: 0.3rem 0.9rem;
+  text-decoration: none;
+  transition: border-color 0.2s, color 0.2s;
+}
+.hero__social-link:hover { border-color: #9B5CF6; color: #9B5CF6; }
+
+.hero__stats {
+  display: flex;
+  gap: 3rem;
+  flex-wrap: wrap;
+  padding-top: 2rem;
+  border-top: 1px solid #1e1e38;
+}
+.hero__stat       { text-align: center; }
+.hero__stat-num   { display: block; font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 900; color: #9B5CF6; }
+.hero__stat-label { font-size: 0.75rem; color: #555; letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* Avatar */
+.hero__avatar-wrap {
+  flex: 1 1 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  min-height: 320px;
+  z-index: 1;
+}
+.hero__avatar-ring {
+  width: 260px; height: 260px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #9B5CF6, #6EE7F7);
+  display: flex; align-items: center; justify-content: center;
+  animation: floatY 4s ease-in-out infinite;
+  box-shadow: 0 0 80px #9B5CF633;
+}
+.hero__avatar {
+  width: 248px; height: 248px;
+  border-radius: 50%;
+  background: #0f0f1e;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 5rem; font-weight: 900; color: #9B5CF6;
+}
+
+/* Floating badges */
+.hero__float-badge {
+  position: absolute;
+  background: #0f0f1e;
+  border-radius: 99px;
+  padding: 0.4rem 1rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+.hero__float-badge--1 {
+  top: 8%; right: 5%;
+  border: 1px solid #61DAFB44; color: #61DAFB;
+  animation: floatY 4s ease-in-out infinite;
+}
+.hero__float-badge--2 {
+  bottom: 12%; right: 0;
+  border: 1px solid #4ade8044; color: #4ade80;
+  animation: floatY 5s ease-in-out infinite reverse;
+}
+.hero__float-badge--3 {
+  bottom: 30%; left: 0;
+  border: 1px solid #9B5CF644; color: #9B5CF6;
+  animation: floatY 6s ease-in-out infinite;
+}
+
+@media (max-width: 768px) {
+  .hero { padding: 7rem 1.5rem 4rem; gap: 3rem; }
+  .hero__avatar-wrap { min-height: 240px; }
+  .hero__avatar-ring { width: 200px; height: 200px; }
+  .hero__avatar      { width: 188px; height: 188px; font-size: 4rem; }
+}
